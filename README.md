@@ -1,2 +1,2 @@
-# L-p-tr-nh-thi-t-b-di-ng
+# Lap trinh thiet bi di dong
 Nhóm 2 - App Dự Báo Thời Tiết
